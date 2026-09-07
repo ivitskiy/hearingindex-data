@@ -1,0 +1,35 @@
+model_id,k_number,k_map_confidence,evidence_tier,clearance_type,has_own_clinical_study,predicate_k_numbers,decision_date,regulatory_path,self_fitting_claim_source,evidence_tier_label
+jabra-enhance-select-700,K254108,high,3,510k,false,K213424,2026-06-25,510(k),,tier 3: public premarket decision evidence linked
+jabra-enhance-select-300,K254108,high,3,510k,false,K213424,2026-06-25,510(k),,tier 3: public premarket decision evidence linked
+jabra-enhance-select-50r,K254108,high,3,510k,false,K213424,2026-06-25,510(k),,tier 3: public premarket decision evidence linked
+lexie-b2-plus,K211008,medium: B2 Powered by Bose = Bose SoundControl (QDD),3,510k,false,DEN180026,2021-05-05,"510(k) (self-fitting, class II)",,tier 3: public premarket decision evidence linked
+lexie-b1,K223137,medium: B1 = Lumen-платформа hearX,2,510k,true,K212609,2023-03-14,"510(k) (self-fitting, class II)",,tier 2: public premarket decision evidence linked
+sony-cre-c10,K220403,medium: Sony page states FDA-cleared self-fitting OTC (WSA platform); exact K unmapped,2,510k,true,DEN180026,2022-08-12,"510(k) (self-fitting, class II)",https://electronics.sony.com/more/otc-hearing-aid/all-otc-hearing-aid/p/crec10-2,tier 2: public premarket decision evidence linked
+sony-cre-c20,K233464,medium: WSA Self-Fitting Gen 2,3,510k,false,K220403,2024-02-09,"510(k) (self-fitting, class II)",,tier 3: public premarket decision evidence linked
+sony-cre-e10,K220403,medium: WSA Vibe SF платформа,2,510k,true,DEN180026,2022-08-12,"510(k) (self-fitting, class II)",,tier 2: public premarket decision evidence linked
+sennheiser-all-day-clear,K230538,high,2,510k,true,K211008,2023-06-16,"510(k) (self-fitting, class II)",,tier 2: public premarket decision evidence linked
+sennheiser-all-day-clear-slim,K230538,high,2,510k,true,K211008,2023-06-16,"510(k) (self-fitting, class II)",,tier 2: public premarket decision evidence linked
+mdhearing-air-3,,none: класс 1/QUG без 510(k) или не сопоставлено,4,,,,,"class I, 510(k)-exempt (QUF)",,"no premarket submission required (class I, 510(k)-exempt (QUF)); no public clinical data found"
+mdhearing-neo,,none: класс 1/QUG без 510(k) или не сопоставлено,4,,,,,"class I, 510(k)-exempt (QUF)",,"no premarket submission required (class I, 510(k)-exempt (QUF)); no public clinical data found"
+mdhearing-neo-xs,K220303,medium,2,510k,true,DEN180026,2022-08-04,510(k),,tier 2: public premarket decision evidence linked
+mdhearing-volt-4,,none: класс 1/QUG без 510(k) или не сопоставлено,4,,,,,"class I, 510(k)-exempt (QUF)",,"no premarket submission required (class I, 510(k)-exempt (QUF)); no public clinical data found"
+mdhearing-volt-max-2,K220303,medium: MDHearing Smart app clearance,2,510k,true,DEN180026,2022-08-04,510(k),,tier 2: public premarket decision evidence linked
+eargo-8,K221698,medium: Eargo 5/6 clearance; 7/Link/SE — уточнить,2,510k,true,K211008,2022-12-21,"510(k) (self-fitting, class II)",,tier 2: public premarket decision evidence linked
+eargo-se,K221698,medium: Eargo 5/6 clearance; 7/Link/SE — уточнить,2,510k,true,K211008,2022-12-21,"510(k) (self-fitting, class II)",,tier 2: public premarket decision evidence linked
+eargo-link,K221698,medium: Eargo 5/6 clearance; 7/Link/SE — уточнить,2,510k,true,K211008,2022-12-21,"510(k) (self-fitting, class II)",,tier 2: public premarket decision evidence linked
+audien-atom-2,,none: класс 1/QUG без 510(k) или не сопоставлено,4,,,,,"class I, 510(k)-exempt (QUF)",,"no premarket submission required (class I, 510(k)-exempt (QUF)); no public clinical data found"
+audien-atom-pro-2,,none: класс 1/QUG без 510(k) или не сопоставлено,4,,,,,"class I, 510(k)-exempt (QUF)",,"no premarket submission required (class I, 510(k)-exempt (QUF)); no public clinical data found"
+audien-ion-2,,none: класс 1/QUG без 510(k) или не сопоставлено,4,,,,,"class I, 510(k)-exempt (QUF)",,"no premarket submission required (class I, 510(k)-exempt (QUF)); no public clinical data found"
+audien-ion-pro-2,,none: класс 1/QUG без 510(k) или не сопоставлено,4,,,,,"class I, 510(k)-exempt (QUF)",,"no premarket submission required (class I, 510(k)-exempt (QUF)); no public clinical data found"
+elehear-beyond-pro,,none: класс 1/QUG без 510(k) или не сопоставлено,4,,,,,"class II, 510(k)-exempt (QUG)",,"no premarket submission required (class II, 510(k)-exempt (QUG)); no public clinical data found"
+elehear-beyond,,none: класс 1/QUG без 510(k) или не сопоставлено,4,,,,,"class II, 510(k)-exempt (QUG)",,"no premarket submission required (class II, 510(k)-exempt (QUG)); no public clinical data found"
+elehear-delight,,none: класс 1/QUG без 510(k) или не сопоставлено,4,,,,,"class II, 510(k)-exempt (QUG)",,"no premarket submission required (class II, 510(k)-exempt (QUG)); no public clinical data found"
+jlab-hear-otc,,none: класс 1/QUG без 510(k) или не сопоставлено,4,,,,,"class II, 510(k)-exempt (QUG)",,"no premarket submission required (class II, 510(k)-exempt (QUG)); no public clinical data found"
+apple-airpods-pro-2,DEN230081,high,1,De Novo,true,,2023-12-04,De Novo,,tier 1: public premarket decision evidence linked
+nuance-audio-glasses,K243150,high,2,510k,true,DEN230081,2025-01-31,510(k),,tier 2: public premarket decision evidence linked
+cearvol-wave,,none: класс 1/QUG без 510(k) или не сопоставлено,4,,,,,"class II, 510(k)-exempt (QUG)",,"no premarket submission required (class II, 510(k)-exempt (QUG)); no public clinical data found"
+cearvol-diamond-x1,,none: класс 1/QUG без 510(k) или не сопоставлено,4,,,,,"class II, 510(k)-exempt (QUG)",,"no premarket submission required (class II, 510(k)-exempt (QUG)); no public clinical data found"
+yeasound-ric800,,,4,,,,,"class II, 510(k)-exempt (QUG)",,"no premarket submission required (class II, 510(k)-exempt (QUG)); no public clinical data found"
+yeasound-ric700,,,4,,,,,"class II, 510(k)-exempt (QUG)",,"no premarket submission required (class II, 510(k)-exempt (QUG)); no public clinical data found"
+audicus-omni-2,,,4,,,,,"class II, 510(k)-exempt (QUG)",,"no premarket submission required (class II, 510(k)-exempt (QUG)); no public clinical data found"
+jvc-eh-z1500,K251208,medium: JVC uses Tuned self-fitting app (K251208 Tuned Self-Fitting Mobile App),2,510k,true,DEN230081; K223848 (reference),2025-09-26,510(k) (self-fitting via Tuned app),,tier 2: public premarket decision evidence linked

@@ -1,0 +1,105 @@
+[
+  {
+    "device_name": "Yeasound RIC800",
+    "grade": "A",
+    "initial": 2.4,
+    "match_confidence": 1.0,
+    "model_id": "yeasound-ric800",
+    "soundscore_leaderboard": 4.7,
+    "tuned": 2.4
+  },
+  {
+    "device_name": "Audicus Omni 2",
+    "grade": "A",
+    "initial": 2.3,
+    "match_confidence": 0.8,
+    "model_id": "audicus-omni-2",
+    "soundscore_leaderboard": 4.6,
+    "tuned": 2.3
+  },
+  {
+    "device_name": "Sennheiser All Day Clear",
+    "grade": "A",
+    "initial": 1.9,
+    "match_confidence": 1.0,
+    "model_id": "sennheiser-all-day-clear",
+    "soundscore_leaderboard": 4.4,
+    "tuned": 1.9
+  },
+  {
+    "device_name": "Elehear Beyond",
+    "grade": "A",
+    "initial": 2.1,
+    "match_confidence": 1.0,
+    "model_id": "elehear-beyond",
+    "soundscore_leaderboard": 4.3,
+    "tuned": 2.3
+  },
+  {
+    "device_name": "Elehear Delight",
+    "grade": "A",
+    "initial": 1.8,
+    "match_confidence": 1.0,
+    "model_id": "elehear-delight",
+    "soundscore_leaderboard": 4.3,
+    "tuned": 1.8
+  },
+  {
+    "device_name": "Yeasound RIC700",
+    "grade": "A",
+    "initial": 1.7,
+    "match_confidence": 1.0,
+    "model_id": "yeasound-ric700",
+    "soundscore_leaderboard": 4.3,
+    "tuned": 1.9
+  },
+  {
+    "device_name": "Elehear Beyond Pro",
+    "grade": "A",
+    "initial": 2.5,
+    "match_confidence": 1.0,
+    "model_id": "elehear-beyond-pro",
+    "soundscore_leaderboard": 4.2,
+    "tuned": 2.5
+  },
+  {
+    "device_name": "Sennheiser All-Day Clear Slim",
+    "grade": "A",
+    "initial": 1.5,
+    "match_confidence": 1.0,
+    "model_id": "sennheiser-all-day-clear-slim",
+    "soundscore_leaderboard": 4.1,
+    "tuned": 1.5
+  },
+  {
+    "device_name": "Jabra Enhance Select 300",
+    "grade": "A",
+    "initial": 1.3,
+    "match_confidence": 1.0,
+    "model_id": "jabra-enhance-select-300",
+    "soundscore_leaderboard": 4.1,
+    "tuned": 1.5
+  },
+  {
+    "device_name": "JVC EH-Z1500",
+    "grade": "A",
+    "initial": 1.8,
+    "match_confidence": 1.0,
+    "model_id": "jvc-eh-z1500",
+    "soundscore_leaderboard": 4.0,
+    "tuned": 2.6
+  },
+  {
+    "device_name": "Lexie B3",
+    "grade": "A",
+    "initial": null,
+    "match_confidence": 0.0,
+    "model_id": null,
+    "product_card_id": "lexie-b3",
+    "soundscore_card": 4.7,
+    "soundscore_leaderboard": null,
+    "source_page": "product_card_snapshot",
+    "source_url": "https://www.hearadvisor.com/products/lexie-b3",
+    "tuned": null
+  }
+]

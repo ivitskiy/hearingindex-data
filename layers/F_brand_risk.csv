@@ -1,0 +1,35 @@
+model_id,status,brand_status,brand_status_source_url,app_name,app_last_update,app_days_since_update,app_rating,app_ratings_n,trustpilot_score,flag_continuity,flag_software,red_flags_count,merged_light,risk_confidence,app_store_id,app_required_for_daily_use,orphan_risk,warranty_intake_end,support_end_date,cloud_end_date,app_off_date,local_functionality,required_app_version,return_vs_support_gap_days,last_verified,stale_after
+jabra-enhance-select-700,current,active (2026-09-06),,Jabra Enhance Select,2026-08-06,32,4.67,6999,4.5,GREEN,GREEN,0,GREEN,full,1502033340,unknown,false,,,,,,,,2026-09-07,
+jabra-enhance-select-300,current,active (2026-09-06),,Jabra Enhance Select,2026-08-06,32,4.67,6999,4.5,GREEN,GREEN,0,GREEN,full,1502033340,unknown,false,,,,,,,,2026-09-07,
+jabra-enhance-select-50r,current,active (2026-09-06),,Jabra Enhance Select,2026-08-06,32,4.67,6999,4.5,GREEN,GREEN,0,GREEN,full,1502033340,unknown,false,,,,,,,,2026-09-07,
+lexie-b2-plus,current,wind-down: LXE Hearing ABC 2026-07-15; warranty intake ends 2026-09-15; support until 2026-10-22; Lexie app/cloud off 2026-10-08,https://lxehearing.com/,Lexie,2026-09-01,6,4.5,2686,3.5,RED,GREEN,1,RED,full,1525380701,unknown,false,2026-09-15,2026-10-22,2026-10-08,2026-10-08,app v9 expected to keep working locally if installed and synced before the date,9,-37,2026-09-07,2026-10-08
+lexie-b1,current,wind-down: LXE Hearing ABC 2026-07-15; warranty intake ends 2026-09-15; support until 2026-10-22; Lexie app/cloud off 2026-10-08,https://lxehearing.com/,Lexie,2026-09-01,6,4.5,2686,3.5,RED,GREEN,1,RED,full,1525380701,unknown,false,2026-09-15,2026-10-22,2026-10-08,2026-10-08,app v9 expected to keep working locally if installed and synced before the date,9,-37,2026-09-07,2026-10-08
+sony-cre-c10,discontinued,active (2026-09-06),,Sony | Hearing Control,2026-08-26,12,2.47,453,,RED,AMBER,1,RED,full,1633950748,unknown,false,,,,,,,,2026-09-07,
+sony-cre-c20,discontinued,active (2026-09-06),,Sony | Hearing Control,2026-08-26,12,2.47,453,,RED,AMBER,1,RED,full,1633950748,unknown,false,,,,,,,,2026-09-07,
+sony-cre-e10,discontinued,active (2026-09-06),,Sony | Hearing Control,2026-08-26,12,2.47,453,,RED,AMBER,1,RED,full,1633950748,unknown,false,,,,,,,,2026-09-07,
+sennheiser-all-day-clear,current,active (2026-09-06),,Sennheiser All-Day Clear,2025-09-25,347,3.16,19,,GREEN,AMBER,0,AMBER,full,1632398035,unknown,false,,,,,,,,2026-09-07,
+sennheiser-all-day-clear-slim,discontinued,active (2026-09-06),,Sennheiser All-Day Clear,2025-09-25,347,3.16,19,,RED,AMBER,1,RED,full,1632398035,unknown,false,,,,,,,,2026-09-07,
+mdhearing-air-3,current,active (2026-09-06),,MDHearing,2026-06-17,82,4.13,1817,4.5,GREEN,GRAY,0,GRAY,full,1244278587,unknown,false,,,,,,,,2026-09-07,
+mdhearing-neo,current,active (2026-09-06),,MDHearing,2026-06-17,82,4.13,1817,4.5,GREEN,GRAY,0,GRAY,full,1244278587,unknown,false,,,,,,,,2026-09-07,
+mdhearing-neo-xs,current,active (2026-09-06),,MDHearing,2026-06-17,82,4.13,1817,4.5,GREEN,GRAY,0,GRAY,full,1244278587,unknown,false,,,,,,,,2026-09-07,
+mdhearing-volt-4,current,active (2026-09-06),,MDHearing,2026-06-17,82,4.13,1817,4.5,GREEN,GRAY,0,GRAY,full,1244278587,unknown,false,,,,,,,,2026-09-07,
+mdhearing-volt-max-2,current,active (2026-09-06),,MDHearing,2026-06-17,82,4.13,1817,4.5,GREEN,GREEN,0,GREEN,full,1244278587,unknown,false,,,,,,,,2026-09-07,
+eargo-8,current,wind-down: LXE Hearing ABC 2026-07-15; warranty intake ends 2026-09-15; support until 2026-10-22; Eargo app/cloud off 2026-10-22,https://lxehearing.com/,Eargo,2026-08-04,34,2.94,152,3.5,RED,GREEN,1,RED,full,1529890348,unknown,false,2026-09-15,2026-10-22,2026-10-22,2026-10-22,app v9 expected to keep working locally if installed and synced before the date,9,-37,2026-09-07,2026-10-08
+eargo-se,current,wind-down: LXE Hearing ABC 2026-07-15; warranty intake ends 2026-09-15; support until 2026-10-22; Eargo app/cloud off 2026-10-22,https://lxehearing.com/,Eargo,2026-08-04,34,2.94,152,3.5,RED,GREEN,1,RED,full,1529890348,unknown,false,2026-09-15,2026-10-22,2026-10-22,2026-10-22,app v9 expected to keep working locally if installed and synced before the date,9,-37,2026-09-07,2026-10-08
+eargo-link,current,wind-down: LXE Hearing ABC 2026-07-15; warranty intake ends 2026-09-15; support until 2026-10-22; Eargo app/cloud off 2026-10-22,https://lxehearing.com/,Eargo,2026-08-04,34,2.94,152,3.5,RED,GRAY,1,RED,full,1529890348,unknown,false,2026-09-15,2026-10-22,2026-10-22,2026-10-22,app v9 expected to keep working locally if installed and synced before the date,9,-37,2026-09-07,2026-10-08
+audien-atom-2,current,active (2026-09-06),,Audien ion Pro,2026-05-18,112,2.07,46,4.5,GREEN,GRAY,0,GRAY,full,6502378834,,false,,,,,,,,2026-09-07,
+audien-atom-pro-2,current,active (2026-09-06),,Audien ion Pro,2026-05-18,112,2.07,46,4.5,GREEN,GRAY,0,GRAY,full,6502378834,,false,,,,,,,,2026-09-07,
+audien-ion-2,current,active (2026-09-06),,Audien ion Pro,2026-05-18,112,2.07,46,4.5,GREEN,GRAY,0,GRAY,full,6502378834,,false,,,,,,,,2026-09-07,
+audien-ion-pro-2,current,active (2026-09-06),,Audien ion Pro,2026-05-18,112,2.07,46,4.5,GREEN,AMBER,0,AMBER,full,6502378834,,false,,,,,,,,2026-09-07,
+elehear-beyond-pro,current,active (2026-09-06),,ELEHEAR,2026-08-28,10,4.14,95,4.5,GREEN,GREEN,0,GREEN,full,6446886717,unknown,false,,,,,,,,2026-09-07,
+elehear-beyond,current,active (2026-09-06),,ELEHEAR,2026-08-28,10,4.14,95,4.5,GREEN,GREEN,0,GREEN,full,6446886717,unknown,false,,,,,,,,2026-09-07,
+elehear-delight,current,active (2026-09-06),,ELEHEAR,2026-08-28,10,4.14,95,4.5,GREEN,GREEN,0,GREEN,full,6446886717,unknown,false,,,,,,,,2026-09-07,
+jlab-hear-otc,current,active (2026-09-06),,JLab Hearing Health,2025-11-12,299,1.94,34,,GREEN,AMBER,0,AMBER,full,6479181179,,false,,,,,,,,2026-09-07,
+apple-airpods-pro-2,current,active (2026-09-06),,,,,,,,GREEN,GRAY,0,GRAY,full,,not_applicable,false,,,,,,,,2026-09-07,
+nuance-audio-glasses,current,active (2026-09-06),,Nuance Audio,2026-06-22,77,2.56,41,,GREEN,GREEN,0,GREEN,full,6477399465,unknown,false,,,,,,,,2026-09-07,
+cearvol-wave,current,active (2026-09-06),,Cearvol,2026-08-25,13,2.59,17,,GREEN,GREEN,0,GREEN,full,6475083036,,false,,,,,,,,2026-09-07,
+cearvol-diamond-x1,current,active (2026-09-06),,Cearvol,2026-08-25,13,2.59,17,,GREEN,GREEN,0,GREEN,full,6475083036,,false,,,,,,,,2026-09-07,
+yeasound-ric800,current,active (2026-09-07),,iYeasound,2026-09-03,4,2.67,3,,GREEN,GREEN,0,GREEN,full,6479745160,,false,,,,,,,,2026-09-07,
+yeasound-ric700,current,active (2026-09-07),,iYeasound,2026-09-03,4,2.67,3,,GREEN,GREEN,0,GREEN,full,6479745160,,false,,,,,,,,2026-09-07,
+audicus-omni-2,current,active (2026-09-07),,,,,,,,GREEN,unknown,0,unknown,partial,,,false,,,,,,,,2026-09-07,
+jvc-eh-z1500,current,active (2026-09-07),,,,,,,,GREEN,unknown,0,unknown,partial,,,false,,,,,,,,2026-09-07,

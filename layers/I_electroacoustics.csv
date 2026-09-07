@@ -1,0 +1,35 @@
+model_id,electroacoustic_standard,freq_range_hz,max_output_db_spl,eq_input_noise_db,hfa_full_on_gain_db,latency_ms,thd_percent,evidence_battery_hours
+jabra-enhance-select-700,ANSI/ASA S3.22:2014; ANSI/CTA 2051:2017; IEC 60118-0:2022,<200->8000,116.0,21.0,47.0,15.0,5.0,
+jabra-enhance-select-300,ANSI/ASA S3.22:2014; ANSI/CTA 2051:2017; IEC 60118-0:2022,<200->8000,116.0,21.0,47.0,15.0,5.0,
+jabra-enhance-select-50r,ANSI/ASA S3.22:2014; ANSI/CTA 2051:2017; IEC 60118-0:2022,<200->8000,116.0,21.0,47.0,15.0,5.0,
+lexie-b2-plus,ANSI/ASA S3.22:2014,<200-8000,113.0,27.0,30.0,,,
+lexie-b1,ANSI/ASA S3.22:2014; ANSI/CTA 2051:2017,200-7000,114.4,26.4,45.0,15.0,,
+sony-cre-c10,ANSI/ASA S3.22:2014; ANSI/CTA 2051:2017,,114.0,,45.0,,,
+sony-cre-c20,ANSI/ASA S3.22:2014; ANSI/CTA 2051:2017,,114.0,23.0,44.0,,,
+sony-cre-e10,ANSI/ASA S3.22:2014; ANSI/CTA 2051:2017,,114.0,,45.0,,,
+sennheiser-all-day-clear,ANSI/ASA S3.22:2014; ANSI/CTA 2051:2017,,,19.0,29.0,,,
+sennheiser-all-day-clear-slim,ANSI/ASA S3.22:2014; ANSI/CTA 2051:2017,,,19.0,29.0,,,
+mdhearing-air-3,,,,,,,,
+mdhearing-neo,,,,,,,,
+mdhearing-neo-xs,ANSI/ASA S3.22:2014; ANSI/CTA 2051:2017,200-7000,120.0,24.0,35.0,15.0,5.0,100.0
+mdhearing-volt-4,,,,,,,,
+mdhearing-volt-max-2,ANSI/ASA S3.22:2014; ANSI/CTA 2051:2017,200-7000,120.0,24.0,35.0,15.0,5.0,100.0
+eargo-8,ANSI/ASA S3.22:2014; ANSI/CTA 2051:2017,<200-7500,106.0,30.0,26.0,5.7,1.0,16.0
+eargo-se,ANSI/ASA S3.22:2014; ANSI/CTA 2051:2017,<200-7500,106.0,30.0,26.0,5.7,1.0,16.0
+eargo-link,ANSI/ASA S3.22:2014; ANSI/CTA 2051:2017,<200-7500,106.0,30.0,26.0,5.7,1.0,16.0
+audien-atom-2,,,,,,,,
+audien-atom-pro-2,,,,,,,,
+audien-ion-2,,,,,,,,
+audien-ion-pro-2,,,,,,,,
+elehear-beyond-pro,,,,,,,,
+elehear-beyond,,,,,,,,
+elehear-delight,,,,,,,,
+jlab-hear-otc,,,,,,,,
+apple-airpods-pro-2,ANSI/CTA 2051:2017,100-10000,105.93,28.2,,3.15,1.0,
+nuance-audio-glasses,ANSI/ASA S3.22:2014; ANSI/CTA 2051:2017,200-6300,112.7,29.9,,8.8,1.0,6.0
+cearvol-wave,,,,,,,,
+cearvol-diamond-x1,,,,,,,,
+yeasound-ric800,,,,,,,,
+yeasound-ric700,,,,,,,,
+audicus-omni-2,,,,,,,,
+jvc-eh-z1500,,,,,,,,

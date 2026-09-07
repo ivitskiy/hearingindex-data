@@ -1,0 +1,35 @@
+model_id,clinical_n,clinical_design,clinical_outcomes,clinical_result_summary,relies_on_predicate_clinical,own_bench_usability_reported
+jabra-enhance-select-700,,none,predicate APHAB/QuickSIN/REAR; subject insertion-gain bench comparison,Leveraged K213424 clinical evidence because BPTA/NAL-NL2 were unchanged; subject form-factor differences were addressed by bench testing.,true,true
+jabra-enhance-select-300,,none,predicate APHAB/QuickSIN/REAR; subject insertion-gain bench comparison,Leveraged K213424 clinical evidence because BPTA/NAL-NL2 were unchanged; subject form-factor differences were addressed by bench testing.,true,true
+jabra-enhance-select-50r,,none,predicate APHAB/QuickSIN/REAR; subject insertion-gain bench comparison,Leveraged K213424 clinical evidence because BPTA/NAL-NL2 were unchanged; subject form-factor differences were addressed by bench testing.,true,true
+lexie-b2-plus,,none,predicate APHAB/QuickSIN/SSQ-12; subject-device REAR validation,Relied on DEN180026 clinical outcomes; a 34-ear REAR validation supported adequate amplification.,true,false
+lexie-b1,64,RCT,APHAB; IOI-HA; QuickSIN; digits-in-noise; in-situ thresholds,"RCT compared self-fit with audiologist fit; outcomes were equivalent/non-inferior, with 64 participants analyzed.",false,false
+sony-cre-c10,28,RCT,APHAB; SSQ-12; QuickSIN; real-ear gain; EMA,Randomized crossover study met its endpoint: Vibe self-fit was non-inferior to HCP fit; no adverse device effects.,false,false
+sony-cre-c20,,none,predicate clinical validation; subject bench electroacoustics,"Self-fitting strategy was unchanged; FDA summary says no new clinical testing was required, with bench tests passing.",true,false
+sony-cre-e10,28,RCT,APHAB; SSQ-12; QuickSIN; real-ear gain; EMA,Randomized crossover study met its endpoint: Vibe self-fit was non-inferior to HCP fit; no adverse device effects.,false,false
+sennheiser-all-day-clear,44,RCT,APHAB; QuickSIN; REAR; comfort,Double-blind randomized crossover study supported non-inferiority after full-period analysis; one non-serious device AE.,false,false
+sennheiser-all-day-clear-slim,44,RCT,APHAB; QuickSIN; REAR; comfort,Double-blind randomized crossover study supported non-inferiority after full-period analysis; one non-serious device AE.,false,false
+mdhearing-air-3,,,,,,false
+mdhearing-neo,,,,,,false
+mdhearing-neo-xs,64,RCT,APHAB; SSQ-12; QuickSIN; REAR/REAG,Self-fit outcomes were non-inferior to professional fit on subjective and objective benefit; no AEs/SAEs.,false,false
+mdhearing-volt-4,,,,,,false
+mdhearing-volt-max-2,64,RCT,APHAB; SSQ-12; QuickSIN; REAR/REAG,Self-fit outcomes were non-inferior to professional fit on subjective and objective benefit; no AEs/SAEs.,false,false
+eargo-8,33,RCT,audiometric thresholds; REAR; APHAB; speech-in-noise; sound quality,"Randomized crossover validation found similar self-fit and audiologist-fit REAR, APHAB, and speech-in-noise outcomes.",false,false
+eargo-se,33,RCT,audiometric thresholds; REAR; APHAB; speech-in-noise; sound quality,"Randomized crossover validation found similar self-fit and audiologist-fit REAR, APHAB, and speech-in-noise outcomes.",false,false
+eargo-link,33,RCT,audiometric thresholds; REAR; APHAB; speech-in-noise; sound quality,"Randomized crossover validation found similar self-fit and audiologist-fit REAR, APHAB, and speech-in-noise outcomes.",false,false
+audien-atom-2,,,,,,false
+audien-atom-pro-2,,,,,,false
+audien-ion-2,,,,,,false
+audien-ion-pro-2,,,,,,false
+elehear-beyond-pro,,,,,,false
+elehear-beyond,,,,,,false
+elehear-delight,,,,,,false
+jlab-hear-otc,,,,,,false
+apple-airpods-pro-2,118,comparative,IOI-HA; QuickSIN; real-ear measure gain,Self-fit IOI-HA benefit was non-inferior to professional fit; QuickSIN and REM showed no substantive differences.,false,false
+nuance-audio-glasses,,single-arm,REAR/insertion gain; speech-in-noise; IOI-HA,"Separate cohorts (29 ears, 19 adults, 23 adults) supported target gain, 3.49 dB speech-in-noise improvement, and meaningful IOI-HA benefit.",false,false
+cearvol-wave,,,,,,false
+cearvol-diamond-x1,,,,,,false
+yeasound-ric800,,,,,,false
+yeasound-ric700,,,,,,false
+audicus-omni-2,,,,,,false
+jvc-eh-z1500,,comparative,audiometric thresholds; REAR; IOI-HA,"NoviOne validation was equivalent to professional audiometry/Lumen155, met ±5 dB REAR criteria, and had non-inferior IOI-HA scores.",false,false

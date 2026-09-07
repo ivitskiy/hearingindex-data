@@ -1,0 +1,303 @@
+{
+  "build_date": "2026-09-07",
+  "build_timestamp": "2026-09-07T00:00:00Z",
+  "outputs": [
+    "claims.json",
+    "dictionary.json",
+    "layers/A_sound.csv",
+    "layers/B_evidence.csv",
+    "layers/C_trace.csv",
+    "layers/D_safety.csv",
+    "layers/E_science.csv",
+    "layers/F_brand_risk.csv",
+    "layers/G_tco.csv",
+    "layers/H_price_history.csv",
+    "layers/I_electroacoustics.csv",
+    "layers/X_affiliate.csv",
+    "layers/Z_unmapped.csv",
+    "methodology.json",
+    "models.csv",
+    "models.json",
+    "provenance.csv",
+    "soundscore_cohort.json",
+    "release-manifest.json"
+  ],
+  "raw_inputs": [
+    {
+      "path": "data/raw/2026-09-06-P5-baseline.json",
+      "sha256": "2d0e8975b1ab03994ccd7576f70fb6ebb29407a7c51cdca246f3029bb40623e1"
+    },
+    {
+      "path": "data/raw/2026-09-06-P5b-fda-cluster.json",
+      "sha256": "9fa88975244e635ad297afc73bf4ad79ce5cb5871f54e959e3412419af2310ff"
+    },
+    {
+      "path": "data/raw/2026-09-06-demand-fda-cluster.json",
+      "sha256": "da8da20de1409e7af46bb914f1111c884d1305f40c6c1c6672a48871280e3697"
+    },
+    {
+      "path": "data/raw/2026-09-06-maude-by-oem.json",
+      "sha256": "cbe6f7694cf9f06196f6d5107828da05f97ca4fd12f4661070f35355e542d5da"
+    },
+    {
+      "path": "data/raw/2026-09-06-open-sources-probe.json",
+      "sha256": "d2a1010e19ef5581f70b0e8c060f740d4b284eff94cf5f4a5949f9ba887ca833"
+    },
+    {
+      "path": "data/raw/2026-09-06-openfda-otc-census.json",
+      "sha256": "df67815174d303c1e2bcde7ab905d4a2336faff3db2e259fa40413732ff7e7b5"
+    },
+    {
+      "path": "data/raw/2026-09-06-openfda-udi-brands-pass2.json",
+      "sha256": "cc5a986f357d6d9245d76249f580908d950add638213774ca382f45fa001460a"
+    },
+    {
+      "path": "data/raw/2026-09-06-openfda-udi-brands.json",
+      "sha256": "e644f4d11a8aab1eb82c05a347a442359766c9494c83dc6a6606679fbf774111"
+    },
+    {
+      "path": "data/raw/CHANGELOG.md",
+      "sha256": "070fce48e4eee545d03ae818fe13ef417953bd3c0f7ff65ced559c63a08e8c29"
+    },
+    {
+      "path": "data/raw/appstore-by-id-2026-09-07.json",
+      "sha256": "d7a59644c20130240217ef33edc7180b8e986a95ded999be848706242b64ca03"
+    },
+    {
+      "path": "data/raw/enrich-log.json",
+      "sha256": "a96ea25161eef753dcadf238cd83be62aef593269e83ab25175e2627fd700c8b"
+    },
+    {
+      "path": "data/raw/evidence-510k-PARSE-NOTES.md",
+      "sha256": "ed89f55e2d5e39194783c73f2982c11bcebdf409fdc33d0a0e0f11814b866203"
+    },
+    {
+      "path": "data/raw/evidence-510k-otc.csv",
+      "sha256": "be5e31cf183c7e20bf92ebc11fd723767121309e984c6b68e9464d41fb071ed2"
+    },
+    {
+      "path": "data/raw/evidence-510k-otc.json",
+      "sha256": "dcdd337fbfda8067d0041984441cdec907c48685eb65a69eef0ddba7338f48ce"
+    },
+    {
+      "path": "data/raw/hearadvisor-card-headlines-2026-09-07.json",
+      "sha256": "eacfdddec9412f4edfb1469cdece4e792e930745b94a65c25d2276ae92593a3d"
+    },
+    {
+      "path": "data/raw/hearadvisor-cards-extra-2026-09-07.json",
+      "sha256": "7ba92d1789073fdc70d6d18f2c2bf85f059fd960f9c3981276715a0d97c5d822"
+    },
+    {
+      "path": "data/raw/hearadvisor-cohort-recheck-2026-09-07.json",
+      "sha256": "2bb137fdcb58746eb9e967be377e76fedf6e03930b23b3b2740e497bdd684e96"
+    },
+    {
+      "path": "data/raw/models-v02.csv",
+      "sha256": "cca52e92091bce40233d051f719e008b002777ceaee5782b619b00c43b42585e"
+    },
+    {
+      "path": "data/raw/models.csv",
+      "sha256": "bda410423bb290761afbb8f9df0e406bf89dcba1f772f0d543e0e4ba48f744b0"
+    },
+    {
+      "path": "data/raw/price-history.csv",
+      "sha256": "4cb31e427a1b4111fd867782efe6535099429a92efafbb27b7d8a9db65155af9"
+    },
+    {
+      "path": "data/raw/probes.json",
+      "sha256": "07a4460c8ed45a4eb847333c767a1c3c1b2cbe2e418e805f0df6999b393c1aa0"
+    },
+    {
+      "path": "data/raw/refresh/after_purchase_ingest-2026-09-06.json",
+      "sha256": "46199359ea32a2b8a7f6912bbcf1bf24bdb987fe6a6a8a40b383ff5c87f163df"
+    },
+    {
+      "path": "data/raw/refresh/app_health-2026-09-06.json",
+      "sha256": "e3d6f9b451f6d120c28a2f6d8d0e43a0acc9216cfeeaab810baddb74717bf09e"
+    },
+    {
+      "path": "data/raw/refresh/bot_logs-2026-09-06.json",
+      "sha256": "43b261e2faaa21a83490b01749b938cc2b3072530e39ab61eefa358c88d9bd5a"
+    },
+    {
+      "path": "data/raw/refresh/citation_probe-2026-09-06.json",
+      "sha256": "fcaf4f933414fffba997b7c27add29ad2680d4bceb722c00eacec9a3015fac8d"
+    },
+    {
+      "path": "data/raw/refresh/maude_refresh-2026-09-06.json",
+      "sha256": "36032bc0bcbf96c8b59e55539bf0bf6de74a7ca0732d90bc4d1c9dcb830da525"
+    },
+    {
+      "path": "data/raw/refresh/pending_510k-2026-09-06.json",
+      "sha256": "4180693600ca5a358be798a86bd3012d9cbd4808d6fe0e03bd115d9ec76a46f1"
+    },
+    {
+      "path": "data/raw/refresh/price-history.csv",
+      "sha256": "d0739cd5a6674d4c7a9538a9bad8fa559f1d6516d0f110d0c2564dfef08c677c"
+    },
+    {
+      "path": "data/raw/refresh/price_snapshot-2026-09-06.json",
+      "sha256": "aa4d5b4e82520a6530e770c0196e959eacd511bece504a5c4df890947bf63c6f"
+    },
+    {
+      "path": "data/raw/schema.json",
+      "sha256": "da6ad5eb277345ff4b91de6daba7a9e5a2e032ecc6e9366199c112f33ec0f23b"
+    },
+    {
+      "path": "data/raw/snapshots/07fe2a8a9f.md",
+      "sha256": "2445cf0995874e3aba6912b9947993f0913bb8bcba2192c3b51943fd3de9a9d1"
+    },
+    {
+      "path": "data/raw/snapshots/0ea41389de.md",
+      "sha256": "7dea33b96ef86c2ed39964bf0114ba77e72af4854e96c5bde581eeb0517f4539"
+    },
+    {
+      "path": "data/raw/snapshots/3b0f502c12.md",
+      "sha256": "074f6895a6c343a62b4586a47f049cbbc2e4ded3738897d89457b7e87a29c22f"
+    },
+    {
+      "path": "data/raw/snapshots/3f26fdd697.md",
+      "sha256": "dd4fcfeed07b9272eb8ad79d0d95ffc72665dfc5da3ba3403400fc9b50c8b61a"
+    },
+    {
+      "path": "data/raw/snapshots/4c64837905.md",
+      "sha256": "52572dd23a9d37c5311f0705143984ce646aa0420d8580ef2f71488d8b806fc4"
+    },
+    {
+      "path": "data/raw/snapshots/7a4218a083.md",
+      "sha256": "bfc08136e3661c155b390afefe3c1bba9ce9b293d1adb09bd71ed4783c55cfdc"
+    },
+    {
+      "path": "data/raw/snapshots/c0d8256b04.md",
+      "sha256": "d021eca93ffb2ff2c8127975d9d17d381602b53e929bd5ae9f6942421e2634f9"
+    },
+    {
+      "path": "data/raw/snapshots/card-apple-airpods-pro-2-2026-09-07.md",
+      "sha256": "6a5d3aa1099dbbe2aaffb535efeff5126d953ecbee2ccf2decb9f5408c08d547"
+    },
+    {
+      "path": "data/raw/snapshots/card-audicus-omni-2-2026-09-07.md",
+      "sha256": "3dd9937f87b16027f186b04f5612b9e12f56df9ff94c1b2f712e938da531187f"
+    },
+    {
+      "path": "data/raw/snapshots/card-audien-atom-pro-2-2026-09-07.md",
+      "sha256": "d19064e471be2ce8ae90725d2a88e5e14a104dcb7ed5fa07ae13e6c00c4fe406"
+    },
+    {
+      "path": "data/raw/snapshots/card-cearvol-diamond-x1-2026-09-07.md",
+      "sha256": "3947d87dda2a18d018d71386d3d0427400caabca43104209d640fa675f77c7c5"
+    },
+    {
+      "path": "data/raw/snapshots/card-cearvol-wave-2026-09-07.md",
+      "sha256": "05983338293e8750b498593a1b07a6e2e5df323714acfe90520893b79dfa0771"
+    },
+    {
+      "path": "data/raw/snapshots/card-eargo-8-2026-09-07.md",
+      "sha256": "bf8149997817f734f223266aa58fc8b2a3c60c6f82649dc1943d550a4369bdae"
+    },
+    {
+      "path": "data/raw/snapshots/card-eargo-link-2026-09-07.md",
+      "sha256": "b1b0c1cb0194f848b62d7594033cc8ce234379f57f0401f6c5d8be6b96c0b8a1"
+    },
+    {
+      "path": "data/raw/snapshots/card-elehear-beyond-2026-09-07.md",
+      "sha256": "4b6d033f39557bcd92c8f5bb9c92f1729397f862240945d0a86c08a9d834e403"
+    },
+    {
+      "path": "data/raw/snapshots/card-elehear-beyond-pro-2026-09-07.md",
+      "sha256": "c4b38d20eaa295a278ce5bf9de7138f6fbd0801ab8bc1202cfd47f0a382d0fe2"
+    },
+    {
+      "path": "data/raw/snapshots/card-elehear-delight-2026-09-07.md",
+      "sha256": "f4dc5ea950ce2b15346a5e76e8775003bcc6fc9d14afc169f9eae2b37269a342"
+    },
+    {
+      "path": "data/raw/snapshots/card-jabra-enhance-select-300-2026-09-07.md",
+      "sha256": "2072181fad0f6316a5166517736cc9e9eb759eb79b271272cf04d8bfcd29b830"
+    },
+    {
+      "path": "data/raw/snapshots/card-jabra-enhance-select-50r-2026-09-07.md",
+      "sha256": "9aa30de9f85dbf8888a6b7b8649596671d9ede5bd66c03f6d6b39915c22725c0"
+    },
+    {
+      "path": "data/raw/snapshots/card-jabra-enhance-select-700-2026-09-07.md",
+      "sha256": "f6f60ed6182c7d53f828916dedb748c1893f2c0266d5e1542daf2e9ed774f3ba"
+    },
+    {
+      "path": "data/raw/snapshots/card-jlab-hear-otc-2026-09-07.md",
+      "sha256": "b97228cc20d16033831a321dd77ba5c06b168cc52b6503fd1dc46049fcf5c261"
+    },
+    {
+      "path": "data/raw/snapshots/card-jvc-eh-z1500-2026-09-07.md",
+      "sha256": "091118281df79accdddd2bc0c59a808329c657c8b5c347c5f97948c4034f044e"
+    },
+    {
+      "path": "data/raw/snapshots/card-lexie-b2-plus-2026-09-07.md",
+      "sha256": "77310fa120d30a2c89ac188d4e9da5252a6bc136502c677b60efaea7ff172d0c"
+    },
+    {
+      "path": "data/raw/snapshots/card-lexie-b3-2026-09-07.md",
+      "sha256": "87bcf16ccaf5254caa880cf338a876f82af4d16b727b65198dcdbe83223e30f6"
+    },
+    {
+      "path": "data/raw/snapshots/card-mdhearing-volt-max-2-2026-09-07.md",
+      "sha256": "abc9e62173088b1c1a70120ac3c8d47e3e07e9ab5bed05ffcc62bc887c48e382"
+    },
+    {
+      "path": "data/raw/snapshots/card-nuance-audio-glasses-2026-09-07.md",
+      "sha256": "6712c1b4dc4b62b2a076aa24a7545397b39c32812511ff6c61a2d45fa5da4f45"
+    },
+    {
+      "path": "data/raw/snapshots/card-sennheiser-all-day-clear-2026-09-07.md",
+      "sha256": "965fddffe693668a95557c1af5fcea899c41607c467a4e528e53880ba966e153"
+    },
+    {
+      "path": "data/raw/snapshots/card-sennheiser-all-day-clear-slim-2026-09-07.md",
+      "sha256": "ba9f3e60488511ad26477217c22e881dd66afd70065d8fde9fc635b638731cdc"
+    },
+    {
+      "path": "data/raw/snapshots/card-sony-cre-c10-2026-09-07.md",
+      "sha256": "6de4866614a83335490f4a6d67f02b59348835d47022e99c408e0fcd521d7874"
+    },
+    {
+      "path": "data/raw/snapshots/card-sony-cre-c20-2026-09-07.md",
+      "sha256": "2a58494e254ecb0acd48288aa622ee3839642ddb5af9db82111c3bed95f222d6"
+    },
+    {
+      "path": "data/raw/snapshots/card-sony-cre-e10-2026-09-07.md",
+      "sha256": "4559150754baf24e70a7f3309374d485c494a81d52d97adbd341469fc2228685"
+    },
+    {
+      "path": "data/raw/snapshots/card-yeasound-ric700-2026-09-07.md",
+      "sha256": "af33f2fd06ce7cf4dbd8e7f88ff7cf40ed359a8b168d89af478dfe9893e44fed"
+    },
+    {
+      "path": "data/raw/snapshots/card-yeasound-ric800-2026-09-07.md",
+      "sha256": "64254cd575bd88cd0e69718ba6ff712599da301aeac63d89dc0e57a7ced43a37"
+    },
+    {
+      "path": "data/raw/snapshots/hearadvisor-best-otc-2026-09-07.md",
+      "sha256": "cd3d41f8938d00ca6fa1eb72c91e868dc0e86f54f73643968a44c4f04a37acb0"
+    },
+    {
+      "path": "data/raw/snapshots/index.json",
+      "sha256": "8666bf61b65b5942dbd6058f06d509f9b9301290f03d1e20d434c95e634bcfae"
+    },
+    {
+      "path": "data/raw/sources.csv",
+      "sha256": "1a65ca9e46569aff5a53ac7b22ddd159a84ca4be78893b3e393cff1daa080ce6"
+    },
+    {
+      "path": "data/raw/wayback-archived-sources.json",
+      "sha256": "a5f44c50dfbafe913fa2eab4b16c054a449d955f0ac3fe3cda1e13826d3b8d3b"
+    },
+    {
+      "path": "data/raw/wayback-prices.csv",
+      "sha256": "5447f0358c4fa9f9c2d64aa2dbe9b504c8658b852acac91b74360160affaca4b"
+    }
+  ],
+  "schema_version": "v1",
+  "script_version": "w6b-v1",
+  "source_hash": "a71d3ed26827895c7a1ffa6dd58c0f00247cd7fdc39a480794b36a15bf183ce6",
+  "version_id": "9875c1844d328901a04e4ffc4cf092a5f0709c6fb8623802ae30c19b09467819"
+}

@@ -1,0 +1,35 @@
+model_id,return_window_days,warranty_months,loss_damage_coverage,subscription_required,subscription_usd_month,subscription_what,optional_care_plan_usd,domes_usd_year,wax_guards_usd_year,batteries_usd_year,charger_included,charger_usd,remote_support_included,professional_fitting_usd,tco_3y_low,tco_3y_high,tco_class,tco_imputation_flag,disclosure_completeness,tco_per_point
+jabra-enhance-select-700,100,36,true,false,,,0.0,,,,true,250.0,true,0.0,1995.0,1995.0,B,,0.5556,525.0
+jabra-enhance-select-300,100,36,true,false,,,0.0,,,,true,250.0,true,0.0,1695.0,1695.0,B,,0.5556,413.41
+jabra-enhance-select-50r,100,36,true,false,,,0.0,,,,true,250.0,true,0.0,1195.0,1195.0,B,,0.5556,322.97
+lexie-b2-plus,45,12,false,false,,Optional Lexie Club is not required,,,,,true,,true,,999.0,1208.79,C,imputed_median_uplift,0.2222,227.05
+lexie-b1,45,12,false,false,,Optional Lexie Club is not required,,,,,false,,true,,649.0,785.29,C,imputed_median_uplift,0.2222,
+sony-cre-c10,45,12,false,false,,,,,,,false,,false,,699.99,846.99,C,imputed_median_uplift,0.2222,170.73
+sony-cre-c20,45,12,false,false,,,,,,,true,,false,,999.99,1209.99,C,imputed_median_uplift,0.2222,285.71
+sony-cre-e10,45,12,false,false,,,,,,,true,,false,,899.99,1088.99,C,imputed_median_uplift,0.2222,195.65
+sennheiser-all-day-clear,45,12,false,false,,,,,,,true,,true,,999.95,1209.94,C,imputed_median_uplift,0.2222,227.26
+sennheiser-all-day-clear-slim,45,12,false,false,,,,,,,true,,true,,599.95,725.94,C,imputed_median_uplift,0.2222,146.33
+mdhearing-air-3,60,12,false,false,,,,19.99,15.0,,true,99.99,true,0.0,297.0,401.97,B,,0.6667,
+mdhearing-neo,45,12,false,false,,,,19.99,15.0,,true,99.99,true,0.0,297.0,401.97,B,,0.6667,
+mdhearing-neo-xs,60,12,false,false,,,,19.99,15.0,,true,99.99,true,0.0,297.0,401.97,B,,0.6667,
+mdhearing-volt-4,60,12,false,false,,,,19.99,15.0,,true,99.99,true,0.0,397.0,501.97,B,,0.6667,
+mdhearing-volt-max-2,60,12,false,false,,,,19.99,15.0,,true,99.99,true,0.0,597.0,701.97,B,,0.6667,199.0
+eargo-8,45,24,true,false,,,,,,,true,,true,,,,,,0.2222,
+eargo-se,45,12,true,false,,,,,,,true,,true,,,,,,0.2222,
+eargo-link,45,12,false,false,,,,,,,true,,false,,,,,,0.2222,
+audien-atom-2,45,12,false,false,,,,24.0,,,true,39.0,false,0.0,189.0,261.0,B,,0.5556,
+audien-atom-pro-2,45,12,false,false,,,,24.0,,,true,39.0,false,0.0,289.0,361.0,B,,0.5556,87.58
+audien-ion-2,45,12,false,false,,,,24.0,,,true,39.0,false,0.0,489.0,561.0,B,,0.5556,
+audien-ion-pro-2,45,12,false,false,,,,24.0,,,true,39.0,false,0.0,689.0,761.0,B,,0.5556,
+elehear-beyond-pro,45,12,false,false,,,179.0,30.0,40.0,,true,,true,99.0,599.0,1346.0,B,,0.6667,142.62
+elehear-beyond,45,12,false,false,,,179.0,30.0,40.0,,true,,true,99.0,399.0,1146.0,B,,0.6667,92.79
+elehear-delight,45,12,false,false,,,179.0,30.0,40.0,,true,,true,99.0,369.0,1116.0,B,,0.6667,85.81
+jlab-hear-otc,30,24,false,false,,,,,,,true,,false,,99.99,120.99,C,imputed_median_uplift,0.2222,28.57
+apple-airpods-pro-2,14,12,false,false,,,,,,,true,,false,,249.0,301.29,C,imputed_median_uplift,0.2222,62.25
+nuance-audio-glasses,30,12,false,false,,,,,,,true,,true,,699.0,845.79,C,imputed_median_uplift,0.2222,179.23
+cearvol-wave,45,12,false,false,,,,,,,true,,true,,497.0,601.37,C,imputed_median_uplift,0.2222,127.44
+cearvol-diamond-x1,45,12,false,false,,,,,,,true,,true,,289.0,349.69,C,imputed_median_uplift,0.2222,78.11
+yeasound-ric800,100,12,,false,,,,,,,true,,true,,549.0,664.29,C,imputed_median_uplift,0.2222,116.81
+yeasound-ric700,100,12,,false,,,,,,,true,,true,,379.0,458.59,C,imputed_median_uplift,0.2222,88.14
+audicus-omni-2,100,,,,,,0.0,,,,false,100.0,true,0.0,1998.0,2107.2,B,imputed_batteries_36_4_per_year,0.4444,434.35
+jvc-eh-z1500,,,,false,,,,,,,true,,true,,999.99,1209.99,C,imputed_median_uplift,0.0,250.0

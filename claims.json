@@ -1,0 +1,58 @@
+{
+  "build_date": "2026-09-07",
+  "claims": [
+    {
+      "claim_id": "CL-FRONT",
+      "method": "M1_dominance/v1",
+      "precision_class": "P5_computed",
+      "source_date": "2026-09-07",
+      "source_url": "https://hearingindex.com/methodology",
+      "text": "18 of 22 OTC hearing aids scored by HearAdvisor (product-card SoundScore, snapshot 2026-09-07) are dominated on price and score by Elehear Delight at $369."
+    },
+    {
+      "claim_id": "CL-RISK",
+      "method": "M9_return_vs_support/v1",
+      "precision_class": "P3_brand_page",
+      "source_date": "2026-09-07",
+      "source_url": "https://lxehearing.com/",
+      "text": "5 of 34 devices belong to LXE Hearing (Eargo, Lexie) — assignment for the benefit of creditors since 2026-07-15; warranty intake ends 2026-09-15; support until 2026-10-22; Lexie cloud/app off 2026-10-08, Eargo 2026-10-22; app v9 keeps working locally if synced before."
+    }
+  ],
+  "counts": {
+    "maude_by_brand": {
+      "Apple": 2,
+      "Audien": 15,
+      "Cearvol": 0,
+      "Eargo": 9,
+      "Elehear": 0,
+      "JLab": 0,
+      "Jabra Enhance": 2,
+      "Lexie": 3,
+      "MDHearing": 0,
+      "Nuance Audio": 0,
+      "Sennheiser": 0,
+      "Sony": 3
+    },
+    "n_apps_stale_365": 0,
+    "n_comparable": 22,
+    "n_dominated": 18,
+    "n_excluded": 3,
+    "n_models": 34,
+    "n_no_premarket": 16,
+    "n_scored": 25,
+    "n_tier1": 1,
+    "n_tier2": 12,
+    "n_tier3": 5,
+    "n_tier4": 16,
+    "n_tier5": 0,
+    "n_winddown": 5,
+    "red_continuity_brands": [
+      "Eargo",
+      "Lexie",
+      "Sennheiser",
+      "Sony"
+    ],
+    "top_dominator": "elehear-delight"
+  },
+  "schema_version": "v1"
+}
